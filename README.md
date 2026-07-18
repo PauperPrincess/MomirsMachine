@@ -43,52 +43,44 @@ Simply select your mana value using the + and - Buttons, then press "ACTIVATE TH
 ## FAQ
 
 Q: "Does this work with INSERT PRINTER HERE"
-A: I don't know. For safety reasons, the code doesn't allow connection with non IVY printers. If you want to test a printer out, compile a custom version, go to line 180 in "MainActivity.kt" and comment it out. If you don't know how to do so, that's called a stop gap
+	A: I don't know. For safety reasons, the code doesn't allow connection with non IVY printers. If you want to test a printer out, 		compile a custom version, go to line 180 in "MainActivity.kt" and comment it out. If you don't know how to do so, that's called a stop gap
 
 
 
 Q: "I'm getting an error "Scryfall returned ..."
-
-A: This means that a lot of people are using my app, probably all at once (Yay me). The easy fix is to try again later. The leet HAXOR strategy (Do people still say that?) Is to open the source code, and change Line 47 of "MainActivity.kt" Private Val APIKEY = "MOMIRVIGBASIC" to something cool. Scryfall tracks the key and the IP. changing that will reduce this error.
+	A: This means that a lot of people are using my app, probably all at once (Yay me). The easy fix is to try again later. The leet HAXOR strategy (Do people still say that?) Is to open the source code, and change Line 47 of "MainActivity.kt" Private Val APIKEY = "MOMIRVIGBASIC" to something cool. Scryfall tracks the key and the IP. changing that will reduce this error.
 
 
 
 Q: "You're so hot and awesome and smart"
-
-A: That's not a question and you're lying.
+	A: That's not a question and you're lying.
 
 
 
 Q: "What's Momir Basic"
-
-A: Why are you reading this? Watch [Rhystic Studies's Video](https://www.youtube.com/watch?v=UA_lhvMBj6c) He's a member of team basilisk.
+	A: Why are you reading this? Watch [Rhystic Studies's Video](https://www.youtube.com/watch?v=UA_lhvMBj6c) He's a member of team basilisk.
 
 
 
 Q: "I have a question not listed here!"
-
-A: Please reach out to me via Discord (@PauperPrincess)
+	A: Please reach out to me via Discord (@PauperPrincess)
 
 
 
 Q: "What's your favorite color combo?"
-
-A: it's a hard pick between Esper, Dimir, and Azorious. 
+	A: it's a hard pick between Esper, Dimir, and Azorious. 
 
 
 
 Q: "I want to help out, add support for XYZ"
-
-A: That's great. Feel free to fork this repo. If you make something really cool, send it to me. I want to keep this somewhat feature light.
+	A: That's great. Feel free to fork this repo. If you make something really cool, send it to me. I want to keep this somewhat feature light.
 
 
 
 Q: "Do you have any plans to edit this?"
-
-A: Yes. One thing I want to do is add support for alternate momir modes. What if you were motoring for instants, or sorceries. What if it were only universes beyond cards? Only Common Cards? Only Blue Cards? I think the easiest way to go about doing this is to add a settings menu. But ummm.... I don't know how to do that (,,>﹏<,,). I'm new to app development as a whole and it took me a while to make this interface so fancy WWWW.
+	A: Yes. One thing I want to do is add support for alternate momir modes. What if you were motoring for instants, or sorceries. What if it were only universes beyond cards? Only Common Cards? Only Blue Cards? I think the easiest way to go about doing this is to add a settings menu. But ummm.... I don't know how to do that (,,>﹏<,,). I'm new to app development as a whole and it took me a while to make this interface so fancy WWWW.
 
 
 
 Q: "Tell us some more about you!"
-
-A: I'm Pauper Princess, I'm a trans woman and an aspiring law student (Not CS, astonishing right?) but I've been coding since I was young. I'm alright at it, but I could never do the sort of reverse engineering I relied on for this project. I'm a big magic the gathering fan. My top 3 favorite commanders are Alandra, Sky Dreamer; Mirko, obsessive theorist; and Tymna Kraum (I'm a dirty CEDH player). I'm a lover of draft, pauper, sealed, and all sorts of wacky formats. (Anyone up for some Booster Blitz?)
+	A: I'm Pauper Princess, I'm a trans woman and an aspiring law student (Not CS, astonishing right?) but I've been coding since I was young. I'm alright at it, but I could never do the sort of reverse engineering I relied on for this project. I'm a big magic the gathering fan. My top 3 favorite commanders are Alandra, Sky Dreamer; Mirko, obsessive theorist; and Tymna Kraum (I'm a dirty CEDH player). I'm a lover of draft, pauper, sealed, and all sorts of wacky formats. (Anyone up for some Booster Blitz?)
