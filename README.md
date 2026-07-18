@@ -44,13 +44,13 @@ Simply select your mana value using the + and - Buttons, then press "ACTIVATE TH
 
 Q: "Does this work with INSERT PRINTER HERE"
 
-	A. I don't know. For safety reasons, the code doesn't allow connection with non IVY printers. If you want to test a printer out, 		compile a custom version, go to line 180 in "MainActivity.kt" and comment it out. If you don't know how to do so, that's called a stop gap
+	- A. I don't know. For safety reasons, the code doesn't allow connection with non IVY printers. If you want to test a printer out, 		compile a custom version, go to line 180 in "MainActivity.kt" and comment it out. If you don't know how to do so, that's called a stop gap
 
 
 
 Q: "I'm getting an error "Scryfall returned ..."
 	
-	A: This means that a lot of people are using my app, probably all at once (Yay me). The easy fix is to try again later. The leet HAXOR strategy (Do people still say that?) Is to open the source code, and change Line 47 of "MainActivity.kt" Private Val APIKEY = "MOMIRVIGBASIC" to something cool. Scryfall tracks the key and the IP. changing that will reduce this error.
+	- A: This means that a lot of people are using my app, probably all at once (Yay me). The easy fix is to try again later. The leet HAXOR strategy (Do people still say that?) Is to open the source code, and change Line 47 of "MainActivity.kt" Private Val APIKEY = "MOMIRVIGBASIC" to something cool. Scryfall tracks the key and the IP. changing that will reduce this error.
 
 
 
