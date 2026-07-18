@@ -78,9 +78,9 @@ Q: "I want to help out, add support for XYZ"
 
 
 Q: "Do you have any plans to edit this?"
-	A. Yes. One thing I want to do is add support for alternate momir modes. What if you were motoring for instants, or sorceries. What if it were only universes beyond cards? Only Common Cards? Only Blue Cards? I think the easiest way to go about doing this is to add a settings menu. But ummm.... I don't know how to do that (,,>﹏<,,). I'm new to app development as a whole and it took me a while to make this interface so fancy WWWW.
+	- A: Yes. One thing I want to do is add support for alternate momir modes. What if you were motoring for instants, or sorceries. What if it were only universes beyond cards? Only Common Cards? Only Blue Cards? I think the easiest way to go about doing this is to add a settings menu. But ummm.... I don't know how to do that (,,>﹏<,,). I'm new to app development as a whole and it took me a while to make this interface so fancy WWWW.
 
 
 
 Q: "Tell us some more about you!"
-	A. I'm Pauper Princess, I'm a trans woman and an aspiring law student (Not CS, astonishing right?) but I've been coding since I was young. I'm alright at it, but I could never do the sort of reverse engineering I relied on for this project. I'm a big magic the gathering fan. My top 3 favorite commanders are Alandra, Sky Dreamer; Mirko, obsessive theorist; and Tymna Kraum (I'm a dirty CEDH player). I'm a lover of draft, pauper, sealed, and all sorts of wacky formats. (Anyone up for some Booster Blitz?)
+	- A: I'm Pauper Princess, I'm a trans woman and an aspiring law student (Not CS, astonishing right?) but I've been coding since I was young. I'm alright at it, but I could never do the sort of reverse engineering I relied on for this project. I'm a big magic the gathering fan. My top 3 favorite commanders are Alandra, Sky Dreamer; Mirko, obsessive theorist; and Tymna Kraum (I'm a dirty CEDH player). I'm a lover of draft, pauper, sealed, and all sorts of wacky formats. (Anyone up for some Booster Blitz?)
