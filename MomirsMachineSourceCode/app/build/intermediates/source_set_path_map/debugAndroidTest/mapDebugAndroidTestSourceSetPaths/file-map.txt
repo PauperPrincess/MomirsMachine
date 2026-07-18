@@ -1,0 +1,4 @@
+com.momirvig.manaprint.test.app-androidTest-0 /Users/LexHome/Documents/MomirsMachine/MomirsMachine1.0.0SourceCode/app/build/generated/res/resValues/androidTest/debug
+com.momirvig.manaprint.test.app-mergeDebugAndroidTestResources-1 /Users/LexHome/Documents/MomirsMachine/MomirsMachine1.0.0SourceCode/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.momirvig.manaprint.test.app-mergeDebugAndroidTestResources-2 /Users/LexHome/Documents/MomirsMachine/MomirsMachine1.0.0SourceCode/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.momirvig.manaprint.test.app-debugAndroidTest-3 /Users/LexHome/Documents/MomirsMachine/MomirsMachine1.0.0SourceCode/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

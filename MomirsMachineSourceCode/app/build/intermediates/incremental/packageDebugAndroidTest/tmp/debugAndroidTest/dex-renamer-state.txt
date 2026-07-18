@@ -1,0 +1,4 @@
+#Sat Jul 18 15:42:00 EDT 2026
+base.0=/Users/LexHome/Documents/MomirsMachine/MomirsMachine1.0.0SourceCode/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/0/classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

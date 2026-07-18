@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.momirvig.manaprint.app-debug-47:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.momirvig.manaprint.app-main-49:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.momirvig.manaprint.app-debug-47:/drawable-nodpi_momir_portrait.png.flat",
+        "source": "com.momirvig.manaprint.app-main-49:/drawable-nodpi/momir_portrait.png"
+    },
+    {
+        "merged": "com.momirvig.manaprint.app-debug-47:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.momirvig.manaprint.app-main-49:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.momirvig.manaprint.app-debug-47:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.momirvig.manaprint.app-main-49:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.momirvig.manaprint.app-debug-47:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.momirvig.manaprint.app-main-49:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.momirvig.manaprint.app-debug-47:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.momirvig.manaprint.app-main-49:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.momirvig.manaprint.app-debug-47:/xml_file_paths.xml.flat",
+        "source": "com.momirvig.manaprint.app-main-49:/xml/file_paths.xml"
+    }
+]
