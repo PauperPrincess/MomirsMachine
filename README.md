@@ -44,7 +44,7 @@ Simply select your mana value using the + and - Buttons, then press "ACTIVATE TH
 
 Q: "Does this work with INSERT PRINTER HERE"
 
-	A: I don't know. For safety reasons, the code doesn't allow connection with non IVY printers. If you want to test a printer out, 		compile a custom version, go to line 180 in "MainActivity.kt" and comment it out. If you don't know how to do so, that's called a stop gap
+	A. I don't know. For safety reasons, the code doesn't allow connection with non IVY printers. If you want to test a printer out, 		compile a custom version, go to line 180 in "MainActivity.kt" and comment it out. If you don't know how to do so, that's called a stop gap
 
 
 
